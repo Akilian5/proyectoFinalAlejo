@@ -228,3 +228,17 @@ ul {
   font-weight: bold;
   margin-bottom: 18px;
 }
+
+/* ---------- About page ---------- */
+.about-intro {
+  margin-bottom: 15px;
+}
+
+.about-highlight {
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+.about-image {
+  width: 100%;
+}
