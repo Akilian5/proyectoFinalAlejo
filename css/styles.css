@@ -1,0 +1,53 @@
+/* ==========================================================================
+   Graphel Web - shared stylesheet
+   ========================================================================== */
+
+/* ---------- Variables ---------- */
+:root {
+  --color-dark: #24282b;
+  --color-brand: #1293d4;
+  --color-accent: #e8491d;
+  --color-panel: #35424a;
+  --color-bg: #f4f4f4;
+  --color-card: #e6e6e6;
+  --color-border: #cccccc;
+  --color-field: #999999;
+  --color-white: #ffffff;
+}
+
+/* ---------- Reset & base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--color-dark);
+  background: var(--color-bg);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ---------- Layout: container ---------- */
+.container {
+  width: 90%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
