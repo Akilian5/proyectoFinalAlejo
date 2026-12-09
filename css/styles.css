@@ -162,3 +162,26 @@ ul {
   border: none;
   cursor: pointer;
 }
+
+/* ---------- Home: feature columns ---------- */
+.features {
+  padding: 30px 0 45px;
+}
+
+.features .container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  text-align: center;
+}
+
+.features img {
+  width: 90px;
+  margin: 0 auto 20px;
+}
+
+.features h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
