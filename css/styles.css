@@ -194,3 +194,37 @@ ul {
   color: var(--color-white);
   background: var(--color-brand);
 }
+
+/* ---------- Inner pages: two-column layout ---------- */
+.page-layout {
+  padding: 20px 0 30px;
+}
+
+.page-layout .container {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 50px;
+  align-items: start;
+}
+
+.page-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+/* ---------- Dark panels & sidebar ---------- */
+.panel {
+  color: var(--color-white);
+  background: var(--color-panel);
+}
+
+.sidebar-panel {
+  padding: 30px 15px;
+}
+
+.sidebar-panel h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
