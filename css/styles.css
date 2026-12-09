@@ -185,3 +185,12 @@ ul {
   font-weight: bold;
   margin-bottom: 18px;
 }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  padding: 32px 0;
+  font-size: 15px;
+  text-align: center;
+  color: var(--color-white);
+  background: var(--color-brand);
+}
